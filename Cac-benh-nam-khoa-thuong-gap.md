@@ -1,3 +1,5 @@
+# Các bệnh nam khoa thường gặp
+
 ## 1. chứng bệnh da bao quy đầu
 
 bao da quy đầu là một cơ quan bao kín ở ngoài "cậu nhỏ", vừa để giữ mức độ ẩm cùng với tránh được một số tác nhân gây nhiễm trùng. Đây là một trong những bệnh nam khoa thường bắt gặp tại đàn ông. Chúng gồm có các căn bệnh sau đây:
